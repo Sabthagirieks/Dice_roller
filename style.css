@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  width: 400px;
+}
+
+h1 {
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #444;
+}
+
+input[type="number"] {
+  padding: 8px;
+  font-size: 1em;
+  width: 60px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  background: #6a5acd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin: 5px;
+}
+
+button:hover {
+  background: #483d8b;
+  transform: scale(1.05);
+}
+
+button.reset {
+  background: #ff6347;
+}
+
+button.reset:hover {
+  background: #e03e1e;
+}
+
+#diceResult {
+  margin-top: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #222;
+}
+
+#diceImages {
+  margin-top: 15px;
+}
+
+#diceImages img {
+  width: 70px;
+  margin: 5px;
+  transition: transform 0.3s;
+}
+
+#diceImages img:hover {
+  transform: rotate(15deg) scale(1.1);
+}

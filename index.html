@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎲 Dice Roller Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <h1>🎲 Dice Roller</h1>
+    <p>Roll one or more dice and see your lucky numbers!</p>
+
+    <label for="num"># of dice:</label>
+    <input type="number" id="num" value="1" min="1" max="6">
+    <br><br>
+    <button onclick="rollDice()">🎲 Roll Dice</button>
+    <button onclick="resetGame()" class="reset">🔄 Reset</button>
+
+    <div id="diceResult"></div>
+    <div id="diceImages"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
